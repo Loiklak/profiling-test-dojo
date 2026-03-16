@@ -3,9 +3,6 @@ import userEvent from "@testing-library/user-event";
 import "@testing-library/jest-dom";
 import { CustomerSearch } from "./DebouncedSearch";
 
-// NOTE: This test intentionally does NOT use fake timers.
-// The 300ms debounce causes real idle gaps that are visible in the CPU profile.
-
 describe("CustomerSearch", () => {
   const setup = () => {
     const user = userEvent.setup();

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { PaymentError } from "./HeavyErrorClass";
+import { PaymentError } from "./ErrorClass";
 
 export function PaymentForm() {
   const [amount, setAmount] = useState("");
