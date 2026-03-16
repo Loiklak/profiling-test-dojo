@@ -22,10 +22,6 @@ pnpm test:jest
 pnpm test:jest:case1
 pnpm test:jest:case2
 pnpm test:jest:case3
-
-# Same with Vitest
-pnpm test:vitest
-pnpm test:vitest:case1
 ```
 
 ## Your Mission
