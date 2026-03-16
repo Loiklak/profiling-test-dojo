@@ -12,10 +12,7 @@
     "test:vitest": "vitest run",
     "test:jest:case1": "jest --testPathPattern=case1",
     "test:jest:case2": "jest --testPathPattern=case2",
-    "test:jest:case3": "jest --testPathPattern=case3",
-    "test:vitest:case1": "vitest run src/case1",
-    "test:vitest:case2": "vitest run src/case2",
-    "test:vitest:case3": "vitest run src/case3"
+    "test:jest:case3": "jest --testPathPattern=case3"
   },
   "dependencies": {
     "lodash": "^4.17.23",
