@@ -8,6 +8,8 @@ This repo contains three intentionally slow test suites. Your goal: figure out *
 
 ## Setup
 
+Recommended Node version : >= 24 (works with v24.7.0)
+
 ```bash
 pnpm install
 ```
