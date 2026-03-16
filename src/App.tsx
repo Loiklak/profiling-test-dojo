@@ -1,6 +1,6 @@
 import { PaymentForm } from "./case1/ErrorDisplay";
-import { TeamRoster } from "./case2/DenseList";
-import { CustomerSearch } from "./case3/DebouncedSearch";
+import { CustomerSearch } from "./case2/DebouncedSearch";
+import { TeamRoster } from "./case3/DenseList";
 import "./App.css";
 
 function App() {
@@ -14,12 +14,12 @@ function App() {
       <PaymentForm />
 
       <hr />
-      <h2>Case 2 — Team Roster</h2>
-      <TeamRoster />
+      <h2>Case 2 — Customer Search</h2>
+      <CustomerSearch />
 
       <hr />
-      <h2>Case 3 — Customer Search</h2>
-      <CustomerSearch />
+      <h2>Case 3 — Team Roster</h2>
+      <TeamRoster />
     </div>
   );
 }

@@ -28,14 +28,6 @@ pnpm test:vitest
 pnpm test:vitest:case1
 ```
 
-## The Cases
-
-| Case | Location | Hint |
-|------|----------|------|
-| 1 | `src/case1/` | Why does this test take so long to **start**? Try profiling with both Jest and Vitest — why is one so much faster? |
-| 2 | `src/case2/` | Why does this test take so long to **query**? |
-| 3 | `src/case3/` | Why does this test have so much **dead time**? |
-
 ## Your Mission
 
 1. Generate a CPU profile for each case (look into Node's `--cpu-prof` flag)
